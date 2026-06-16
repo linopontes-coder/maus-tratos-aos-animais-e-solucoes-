@@ -1,0 +1,40 @@
+<!-- SOLUÇÕES -->
+<div class="card" id="solucoes">
+  <h2>💡 Soluções para combater os maus-tratos</h2>
+
+  <p>
+    Combater maus-tratos aos animais depende da ação de todos: governo, ONGs e população.
+    Pequenas atitudes podem salvar vidas.
+  </p>
+
+  <h3>🐾 O que você pode fazer:</h3>
+  <ul>
+    <li>Adotar animais em vez de comprar</li>
+    <li>Não abandonar animais em hipótese alguma</li>
+    <li>Denunciar maus-tratos às autoridades</li>
+    <li>Apoiar ONGs de proteção animal</li>
+    <li>Oferecer água e comida para animais em situação de rua (quando possível)</li>
+    <li>Castração para evitar superpopulação</li>
+  </ul>
+
+  <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a" alt="Pessoa ajudando cachorro">
+
+  <h3>🏠 Adoção responsável</h3>
+  <p>
+    Antes de adotar, pense se você tem tempo, dinheiro e espaço para cuidar do animal por toda a vida.
+    Animais vivem muitos anos e precisam de responsabilidade.
+  </p>
+
+  <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1" alt="Adoção de cachorro">
+
+  <h3>🏥 Cuidados básicos</h3>
+  <ul>
+    <li>Vacinação em dia</li>
+    <li>Alimentação adequada</li>
+    <li>Água limpa sempre disponível</li>
+    <li>Consultas veterinárias regulares</li>
+    <li>Ambiente limpo e seguro</li>
+  </ul>
+
+  <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e" alt="Veterinário cuidando de animal">
+</div>
